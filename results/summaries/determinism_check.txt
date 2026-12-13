@@ -1,0 +1,8 @@
+PU 5C, ERM, seed 8, trained twice:
+seed 8 run 0: acc 0.3354 (542 s)
+seed 8 run 1: acc 0.3354 (389 s)
+seed 8: identical predictions 1.0000, max |dp| 0.00e+00
+
+HUST 17C, two stored runs re-trained:
+verify 17C erm seed 8: identical argmax 1.0000, bit-identical True
+verify 17C mix seed 9: identical argmax 1.0000, bit-identical True

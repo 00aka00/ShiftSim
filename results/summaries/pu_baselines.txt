@@ -1,0 +1,30 @@
+5C ERM                        mean  39.2  sd  6.0  fresh(11-15)  38.3  [36.6 35.8 49.7 32.5 42.2 45.9 35.2 35.8]
+5C G1 naive rpm resampling    mean  20.2  sd  2.5  fresh(11-15)  21.6  [15.5 20.  17.8 20.8 21.8 21.3 23.3 20.8]
+5C G2 generic                 mean  27.0  sd  6.0  fresh(11-15)  25.7  [29.5 31.1 27.2 25.6 20.5 34.6 16.4 31.3]
+5C G2x2 two generic copies    mean  23.5  sd  5.4  fresh(11-15)  25.0  [13.2 29.3 20.7 19.3 24.2 26.8 27.1 27.4]
+5C MIX 4 LLM simulators       mean  46.8  sd  7.1  fresh(11-15)  45.6  [37.  55.9 53.1 43.2 39.  51.7 51.4 42.9]
+5C COMBO MIX + G2             mean  38.8  sd  2.9  fresh(11-15)  39.1  [38.7 41.  35.2 40.8 33.7 40.8 39.  41.3]
+   MIX 4 LLM simulators - ERM: +7.5, wins 7/8, Wilcoxon p=0.023, Welch p=0.0383, MWU p=0.0238
+   MIX 4 LLM simulators - G1 naive rpm resampling: +26.6, wins 8/8, Wilcoxon p=0.008, Welch p=0.0000, MWU p=0.0002
+   MIX 4 LLM simulators - G2 generic: +19.7, wins 8/8, Wilcoxon p=0.008, Welch p=0.0000, MWU p=0.0002
+   G2 generic - ERM: -12.2, wins 0/8, Wilcoxon p=0.008, Welch p=0.0012, MWU p=0.0013
+   COMBO MIX + G2 - ERM: -0.4, wins 5/8, Wilcoxon p=0.945, Welch p=0.8619, MWU p=0.9581
+   COMBO MIX + G2 - MIX 4 LLM simulators: -8.0, wins 1/8, Wilcoxon p=0.023, Welch p=0.0158, MWU p=0.0207
+   COMBO MIX + G2 - G2 generic: +11.8, wins 8/8, Wilcoxon p=0.008, Welch p=0.0005, MWU p=0.0003
+   COMBO MIX + G2 - G2x2 two generic copies: +15.3, wins 8/8, Wilcoxon p=0.008, Welch p=0.0000, MWU p=0.0002
+   G2x2 two generic copies - G2 generic: -3.5, wins 2/8, Wilcoxon p=0.250, Welch p=0.2399, MWU p=0.1949
+7C ERM                        mean  47.1  sd  6.3  fresh(11-15)  44.8  [44.2 58.8 49.4 49.1 46.1 47.9 36.5 44.6]
+7C G1 naive rpm resampling    mean  53.4  sd  6.8  fresh(11-15)  51.5  [56.  57.  56.7 54.2 55.2 55.5 36.7 55.7]
+7C G2 generic                 mean  63.8  sd  4.7  fresh(11-15)  62.4  [67.7 62.  68.7 65.9 65.1 66.8 56.  57.9]
+7C G2x2 two generic copies    mean  67.0  sd  2.7  fresh(11-15)  66.9  [64.8 69.3 67.6 72.  65.3 68.1 64.3 64.8]
+7C MIX 4 LLM simulators       mean  60.1  sd  3.0  fresh(11-15)  58.4  [63.1 64.3 61.5 58.8 58.7 58.8 55.  61. ]
+7C COMBO MIX + G2             mean  71.2  sd  4.1  fresh(11-15)  72.0  [72.8 73.7 62.5 75.8 73.7 71.  68.9 70.9]
+   MIX 4 LLM simulators - ERM: +13.1, wins 8/8, Wilcoxon p=0.008, Welch p=0.0003, MWU p=0.0023
+   MIX 4 LLM simulators - G1 naive rpm resampling: +6.8, wins 8/8, Wilcoxon p=0.008, Welch p=0.0283, MWU p=0.0047
+   MIX 4 LLM simulators - G2 generic: -3.6, wins 2/8, Wilcoxon p=0.078, Welch p=0.0889, MWU p=0.1049
+   G2 generic - ERM: +16.7, wins 8/8, Wilcoxon p=0.008, Welch p=0.0000, MWU p=0.0006
+   COMBO MIX + G2 - ERM: +24.1, wins 8/8, Wilcoxon p=0.008, Welch p=0.0000, MWU p=0.0009
+   COMBO MIX + G2 - MIX 4 LLM simulators: +11.0, wins 8/8, Wilcoxon p=0.008, Welch p=0.0000, MWU p=0.0019
+   COMBO MIX + G2 - G2 generic: +7.4, wins 7/8, Wilcoxon p=0.039, Welch p=0.0047, MWU p=0.0054
+   COMBO MIX + G2 - G2x2 two generic copies: +4.1, wins 7/8, Wilcoxon p=0.078, Welch p=0.0349, MWU p=0.0403
+   G2x2 two generic copies - G2 generic: +3.3, wins 6/8, Wilcoxon p=0.109, Welch p=0.1143, MWU p=0.3181

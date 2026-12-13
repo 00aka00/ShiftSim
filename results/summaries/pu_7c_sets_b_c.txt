@@ -1,0 +1,38 @@
+erm        mean  47.1 sd  6.3 [44.2 58.8 49.4 49.1 46.1 47.9 36.5 44.6]
+hmix       mean  49.5 sd  5.6 [53.5 58.9 51.6 47.8 45.8 51.7 44.9 41.5]
+g2generic  mean  63.8 sd  4.7 [67.7 62.  68.7 65.9 65.1 66.8 56.  57.9]
+g2x2       mean  67.0 sd  2.7 [64.8 69.3 67.6 72.  65.3 68.1 64.3 64.8]
+hcombo     mean  64.0 sd  4.9 [71.8 68.3 66.2 63.  64.2 59.5 63.2 56. ]
+mix1234    mean  60.1 sd  3.0 [63.1 64.3 61.5 58.8 58.7 58.8 55.  61. ]
+mixB       mean  67.1 sd  5.9 [68.9 67.1 64.2 65.9 70.4 78.  57.5 64.6]
+mixC       mean  72.9 sd  3.7 [76.8 78.  72.9 73.7 72.5 72.3 71.4 65.6]
+mixB7      mean  66.1 sd  8.2 [73.3 68.5 71.  50.  71.2 71.  57.  66.9]
+combo      mean  71.2 sd  4.1 [72.8 73.7 62.5 75.8 73.7 71.  68.9 70.9]
+comboB     mean  72.4 sd  4.9 [76.5 73.6 68.1 80.  73.9 72.9 64.6 69.2]
+comboC     mean  71.5 sd  2.4 [68.8 70.5 74.8 67.8 73.5 71.8 73.6 70.9]
+comboB7    mean  73.3 sd  2.8 [76.4 76.1 68.9 74.2 73.1 75.5 69.9 72.5]
+ermNEW (seeds 8-11) [47.2 56.4 44.2 44. ] stored [44.2 58.8 49.4 49.1]
+g2x2NEW (seeds 8-11) [68.4 74.8 74.5 72.8] stored [64.8 69.3 67.6 72. ]
+E1 mix1234 - erm: +13.1, wins 8/8, Welch p=0.0003, MWU p=0.0023
+E1 mixB - erm: +20.0, wins 8/8, Welch p=0.0000, MWU p=0.0003
+E1 mixC - erm: +25.8, wins 8/8, Welch p=0.0000, MWU p=0.0002
+E1 mixB7 - erm: +19.0, wins 8/8, Welch p=0.0002, MWU p=0.0019
+E2 mix1234 - hmix: +10.7, wins 8/8, Welch p=0.0006, MWU p=0.0019
+E2 mixB - hmix: +17.6, wins 8/8, Welch p=0.0000, MWU p=0.0003
+E2 mixC - hmix: +23.4, wins 8/8, Welch p=0.0000, MWU p=0.0002
+E2 mixB7 - hmix: +16.6, wins 8/8, Welch p=0.0005, MWU p=0.0054
+E3 mix1234 - g2generic: -3.6, wins 2/8, Welch p=0.0889, MWU p=0.1049
+E3 mixB - g2generic: +3.3, wins 6/8, Welch p=0.2355, MWU p=0.3442
+E3 mixC - g2generic: +9.1, wins 8/8, Welch p=0.0008, MWU p=0.0019
+E3 mixB7 - g2generic: +2.3, wins 7/8, Welch p=0.4977, MWU p=0.1559
+E4 combo - g2x2: +4.1, wins 7/8, Welch p=0.0349, MWU p=0.0403
+E4 comboB - g2x2: +5.3, wins 8/8, Welch p=0.0218, MWU p=0.0354
+E4 comboC - g2x2: +4.4, wins 7/8, Welch p=0.0042, MWU p=0.0135
+E4 comboB7 - g2x2: +6.3, wins 8/8, Welch p=0.0004, MWU p=0.0027
+E5 combo - hcombo: +7.1, wins 7/8, Welch p=0.0074, MWU p=0.0180
+E5 comboB - hcombo: +8.3, wins 8/8, Welch p=0.0045, MWU p=0.0047
+E5 comboC - hcombo: +7.4, wins 7/8, Welch p=0.0033, MWU p=0.0063
+E5 comboB7 - hcombo: +9.3, wins 8/8, Welch p=0.0007, MWU p=0.0006
+E6 MIX set means [60.1 67.1 72.9] B,C only 70.0; mean of three 66.7, t-interval [50.8, 82.5]
+E6 COMBO set means [71.2 72.4 71.5] B,C only 71.9; mean of three 71.7, t-interval [70.1, 73.2]
+singles {'c1': 60.7, 'c2': 62.3, 'c3': 52.9, 'c4': 56.2, 'c5': 61.4, 'c6': 61.5, 'c7': 66.1, 'c8': 68.1, 'c9': 64.0, 'c10': 69.5, 'c11': 68.9, 'c12': 63.6, 'c13': 56.2}

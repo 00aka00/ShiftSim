@@ -1,0 +1,5 @@
+5C ermRE seed 8: test 0.3492  (185 s)
+5C ermRE seed 12: test 0.3808  (179 s)
+5C mixRE seed 8: test 0.3088  (178 s)
+5C mixRE seed 9: test 0.5579  (174 s)
+5C mixRE seed 12: test 0.4346  (194 s)

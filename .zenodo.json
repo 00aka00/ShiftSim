@@ -1,0 +1,21 @@
+{
+  "title": "ShiftSim: LLM-Written Physical Simulators for Fault Diagnosis Under Unseen Operating Conditions (code, simulators and results)",
+  "upload_type": "software",
+  "description": "<p>Code, simulators and results for the paper \"ShiftSim: LLM-Written Physical Simulators for Fault Diagnosis Under Unseen Operating Conditions\", submitted to IEEE ISIE 2027.</p><p>Contents: the task files, self-checks and simulators of all 38 agents, the experiment protocols, the scripts for data preparation, training, analysis and figures, the test-set predictions of every trained CNN, and the full agent logs. The PU and HUST datasets are not included.</p>",
+  "creators": [
+    {
+      "name": "Lin, Chenbo",
+      "affiliation": "Newcastle University"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "fault diagnosis",
+    "large language models",
+    "data augmentation",
+    "domain generalization",
+    "rolling bearings",
+    "operating conditions"
+  ],
+  "version": "v1.0"
+}

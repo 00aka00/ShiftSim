@@ -1,0 +1,42 @@
+5C erm        mean  39.2 sd  6.0  fresh  38.3  [36.6 35.8 49.7 32.5 42.2 45.9 35.2 35.8]
+5C g1naive    mean  20.2 sd  2.5  fresh  21.6  [15.5 20.  17.8 20.8 21.8 21.3 23.3 20.8]
+5C g2generic  mean  27.0 sd  6.0  fresh  25.7  [29.5 31.1 27.2 25.6 20.5 34.6 16.4 31.3]
+5C g2x2       mean  23.5 sd  5.4  fresh  25.0  [13.2 29.3 20.7 19.3 24.2 26.8 27.1 27.4]
+5C mix1234    mean  46.8 sd  7.1  fresh  45.6  [37.  55.9 53.1 43.2 39.  51.7 51.4 42.9]
+5C combo      mean  38.8 sd  2.9  fresh  39.1  [38.7 41.  35.2 40.8 33.7 40.8 39.  41.3]
+5C hmix       mean  30.1 sd 13.8  fresh  28.4  [28.2 50.1 20.5 26.9 10.8 19.5 46.9 37.8]
+5C hcombo     mean  27.5 sd  5.7  fresh  28.5  [20.3 31.8 25.8 34.7 20.9 23.3 33.9 29.7]
+5C single hpv     seeds 8-10:  31.8  [38.2 41.  16.3]
+5C single hwsola  seeds 8-10:  32.5  [25.8 53.6 18. ]
+5C single hlpc    seeds 8-10:  21.4  [18.8 25.4 20. ]
+5C single c1      seeds 8-10:  45.2  [27.1 55.2 53.4]
+5C single c2      seeds 8-10:  27.9  [20.2 31.7 31.8]
+5C single c3      seeds 8-10:  21.5  [19.4 24.4 20.6]
+5C single c4      seeds 8-10:  33.5  [21.6 45.8 33. ]
+   mix1234 - hmix: +16.7, wins 8/8, Welch p=0.0119, MWU p=0.0148
+   hmix - erm: -9.1, wins 3/8, Welch p=0.1186, MWU p=0.2268
+   hmix - g1naive: +9.9, wins 6/8, Welch p=0.0826, MWU p=0.1949
+   combo - hcombo: +11.2, wins 8/8, Welch p=0.0005, MWU p=0.0006
+   hcombo - g2x2: +4.0, wins 6/8, Welch p=0.1695, MWU p=0.2345
+   hcombo - g2generic: +0.5, wins 4/8, Welch p=0.8621, MWU p=0.7984
+7C erm        mean  47.1 sd  6.3  fresh  44.8  [44.2 58.8 49.4 49.1 46.1 47.9 36.5 44.6]
+7C g1naive    mean  53.4 sd  6.8  fresh  51.5  [56.  57.  56.7 54.2 55.2 55.5 36.7 55.7]
+7C g2generic  mean  63.8 sd  4.7  fresh  62.4  [67.7 62.  68.7 65.9 65.1 66.8 56.  57.9]
+7C g2x2       mean  67.0 sd  2.7  fresh  66.9  [64.8 69.3 67.6 72.  65.3 68.1 64.3 64.8]
+7C mix1234    mean  60.1 sd  3.0  fresh  58.4  [63.1 64.3 61.5 58.8 58.7 58.8 55.  61. ]
+7C combo      mean  71.2 sd  4.1  fresh  72.0  [72.8 73.7 62.5 75.8 73.7 71.  68.9 70.9]
+7C hmix       mean  49.5 sd  5.6  fresh  46.3  [53.5 58.9 51.6 47.8 45.8 51.7 44.9 41.5]
+7C hcombo     mean  64.0 sd  4.9  fresh  61.2  [71.8 68.3 66.2 63.  64.2 59.5 63.2 56. ]
+7C single hpv     seeds 8-10:  48.4  [45.3 59.7 40.3]
+7C single hwsola  seeds 8-10:  48.8  [45.5 60.  40.9]
+7C single hlpc    seeds 8-10:  53.5  [55.4 56.8 48.2]
+7C single c1      seeds 8-10:  60.7  [61.3 63.7 57. ]
+7C single c2      seeds 8-10:  62.3  [60.4 64.  62.6]
+7C single c3      seeds 8-10:  52.9  [52.  56.7 50.1]
+7C single c4      seeds 8-10:  56.2  [53.3 61.3 54. ]
+   mix1234 - hmix: +10.7, wins 8/8, Welch p=0.0006, MWU p=0.0019
+   hmix - erm: +2.4, wins 5/8, Welch p=0.4309, MWU p=0.4418
+   hmix - g1naive: -3.9, wins 2/8, Welch p=0.2310, MWU p=0.0830
+   combo - hcombo: +7.1, wins 7/8, Welch p=0.0074, MWU p=0.0180
+   hcombo - g2x2: -3.0, wins 1/8, Welch p=0.1596, MWU p=0.1275
+   hcombo - g2generic: +0.3, wins 3/8, Welch p=0.9119, MWU p=1.0000

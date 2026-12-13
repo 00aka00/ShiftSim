@@ -1,0 +1,4 @@
+20C axis Y: ERM 68.8 [75.4 68.1 62.8]  ShiftSim 73.9 [83.6 69.5 68.5]  diff +5.1
+20C axis Z: ERM 95.4 [95.5 91.6 98.9]  ShiftSim 91.6 [94.3 97.4 83.2]  diff -3.7
+17C axis Y: ERM 68.0 [67.7 71.  65.4]  ShiftSim 60.4 [65.3 56.7 59.2]  diff -7.6
+17C axis Z: ERM 69.0 [73.3 70.7 62.9]  ShiftSim 79.3 [86.8 74.6 76.5]  diff +10.3

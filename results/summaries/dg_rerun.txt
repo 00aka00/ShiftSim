@@ -1,0 +1,28 @@
+== 5C  ERM (deterministic) 40.9 (6.9), published ERM 32.47
+dcoral   38.3 ( 5.3)  published 39.45  vs ERM  -2.5 wins 2/8 paired p(2s) 0.3254
+cnnc     35.6 ( 4.5)  published 34.72  vs ERM  -5.2 wins 2/8 paired p(2s) 0.0372
+dgnis    26.6 ( 3.4)  published 25.65  vs ERM -14.3 wins 0/8 paired p(2s) 0.0007
+dcoral+MIX 67.0 (6.0) - dcoral +28.7, wins 8/8, paired p 3.193e-08
+dcoral+MIX - MIX set B +0.8, Welch p(2s) 0.8606
+== 7C  ERM (deterministic) 46.6 (3.9), published ERM 54.64
+dcoral   49.0 ( 4.1)  published 51.34  vs ERM  +2.4 wins 6/8 paired p(2s) 0.0318
+cnnc     52.6 ( 5.6)  published 48.41  vs ERM  +6.0 wins 7/8 paired p(2s) 0.0065
+dgnis    46.1 ( 6.9)  published 56.27  vs ERM  -0.5 wins 4/8 paired p(2s) 0.8607
+dgnis+MIX 54.7 (3.8) - dgnis +8.6, wins 8/8, paired p 0.002042
+dgnis+MIX - MIX set B -12.4, Welch p(2s) 0.0003
+== 17C  ERM (deterministic) 70.2 (7.6), published ERM 64.92
+dcoral   55.9 (11.6)  published 72.56  vs ERM -14.4 wins 2/8 paired p(2s) 0.0466
+cnnc     70.1 ( 7.2)  published 76.94  vs ERM  -0.1 wins 3/8 paired p(2s) 0.9831
+dgnis    61.1 (10.1)  published 58.83  vs ERM  -9.1 wins 2/8 paired p(2s) 0.0860
+cnnc+MIX 80.1 (4.8) - cnnc +10.0, wins 7/8, paired p 0.009442
+cnnc+MIX - MIX -4.3, wins 1/8, paired p(2s) 0.1505
+== 20C  ERM (deterministic) 70.9 (2.1), published ERM 95.02
+dcoral   72.3 ( 2.6)  published 92.26  vs ERM  +1.5 wins 6/8 paired p(2s) 0.3149
+cnnc     73.6 ( 2.7)  published 95.21  vs ERM  +2.7 wins 7/8 paired p(2s) 0.0065
+dgnis    71.9 ( 1.2)  published 76.25  vs ERM  +1.1 wins 5/8 paired p(2s) 0.1709
+cnnc+MIX 85.7 (3.1) - cnnc +12.1, wins 8/8, paired p 3.407e-05
+cnnc+MIX - MIX -8.7, wins 0/8, paired p(2s) 0.0036
+Holm D1 5C: p=3.193e-08 threshold 0.0125 -> met
+Holm D1 20C: p=3.407e-05 threshold 0.0167 -> met
+Holm D1 7C: p=0.002042 threshold 0.0250 -> met
+Holm D1 17C: p=0.009442 threshold 0.0500 -> met

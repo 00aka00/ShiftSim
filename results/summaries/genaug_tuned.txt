@@ -1,0 +1,24 @@
+== 5C: LOSO scores {'none': 0.8211111111111111, '1.05': 0.9170833333333333, '1.15': 0.8384722222222222, '1.35': 0.8452777777777777, '1.667': 0.8372222222222222} -> 1.05  (G2T = g2t)
+ERM 39.2 (6.0)  G2T 37.0 (7.2)
+ERM re-run (deterministic) 40.9 (6.9)
+G2T - ERM re-run -3.8, Welch p(two-sided) 0.2942
+mix1234 - G2T +9.8, Welch p(one-sided) 0.0082
+mixB - G2T +29.2, Welch p(one-sided) 0.0000
+mixC - G2T +35.2, Welch p(one-sided) 0.0000
+mixD - G2T +38.9, Welch p(one-sided) 0.0000
+== 7C: LOSO scores {'none': 0.7827777777777779, '1.05': 0.7799999999999999, '1.15': 0.7591666666666667, '1.35': 0.7222222222222222, '1.667': 0.6775000000000001} -> none  (G2T = erm)
+ERM 47.1 (6.3)  G2T 47.1 (6.3)
+ERM re-run (deterministic) 46.6 (3.9)
+mix1234 - G2T +13.1, Welch p(one-sided) 0.0002
+mixB - G2T +20.0, Welch p(one-sided) 0.0000
+mixC - G2T +25.8, Welch p(one-sided) 0.0000
+== 17C: LOSO scores {'none': 0.8088888888888889, '1.05': 0.7314814814814815, '1.15': 0.7387037037037038, '1.35': 0.7403703703703703, '1.667': 0.6929629629629629} -> none  (G2T = erm)
+ERM 70.2 (7.6)  G2T 70.2 (7.6)
+MIX - G2T +14.2, wins 8/8, paired p 0.0017
+G2T - ERM +0.0, wins 0/8, paired p(two-sided) 1.0000
+== 20C: LOSO scores {'none': 0.6537037037037038, '1.05': 0.6918518518518519, '1.15': 0.7114814814814814, '1.35': 0.6211111111111111, '1.667': 0.5722222222222222} -> 1.15  (G2T = g2t)
+ERM 70.9 (2.1)  G2T 67.3 (2.4)
+MIX - G2T +27.0, wins 8/8, paired p 0.0000
+G2T - ERM -3.5, wins 1/8, paired p(two-sided) 0.0130
+Holm 20C MIX > G2T: p=0.0000 threshold 0.0250 -> met
+Holm 17C MIX > G2T: p=0.0017 threshold 0.0500 -> met

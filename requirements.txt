@@ -1,0 +1,7 @@
+# Versions used for the paper (Python 3.9.13). Install the CUDA build of torch from pytorch.org for training.
+numpy==2.0.2
+scipy==1.13.1
+pandas==2.3.3
+matplotlib==3.9.4
+torch==2.5.1
+gdown          # only for downloading the HUST raw files

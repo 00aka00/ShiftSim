@@ -1,0 +1,3 @@
+{"separates_interference": {"c9": true, "c10": true, "c11": true, "c12": true, "c13": true, "c14": true, "c15": true, "c16": true},
+ "failed_check": [],
+ "note": "Labelled 3 Dec 2026 from code, before training. Every one treats the bursty/impulsive electrical part (or its time-varying level, c12) separately from the vibration and keeps its absolute level; the literal 'tonal or supply-line component kept unshifted' reading fits none (c10 moves its inverter lines with the shaft). No contrast group, so D4 cannot be tested within c9-c16."}

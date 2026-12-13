@@ -1,0 +1,75 @@
+task  seed       arm  test_acc  csv_score pick
+  5C     8 SINGLE_c1  0.270833   0.791459  NaN
+  5C     8 SINGLE_c2  0.202500   0.786346  NaN
+  5C     8 SINGLE_c3  0.193750   0.739359  NaN
+  5C     8 SINGLE_c4  0.215833   0.732172  NaN
+  5C     8       AVG  0.220729        NaN  NaN
+  5C     8       ENS  0.205417        NaN  NaN
+  5C     8       CSV  0.270833        NaN   c1
+  5C     8     PRUNE  0.195417        NaN  -c4
+  5C     8    ORACLE  0.270833        NaN  NaN
+  5C     8       MIX  0.369583        NaN  NaN
+  5C     9 SINGLE_c1  0.551667   0.795191  NaN
+  5C     9 SINGLE_c2  0.316667   0.826285  NaN
+  5C     9 SINGLE_c3  0.243750   0.825871  NaN
+  5C     9 SINGLE_c4  0.457917   0.803897  NaN
+  5C     9       AVG  0.392500        NaN  NaN
+  5C     9       ENS  0.453750        NaN  NaN
+  5C     9       CSV  0.316667        NaN   c2
+  5C     9     PRUNE  0.370417        NaN  -c1
+  5C     9    ORACLE  0.551667        NaN  NaN
+  5C     9       MIX  0.558750        NaN  NaN
+  5C    10 SINGLE_c1  0.534167   0.817579  NaN
+  5C    10 SINGLE_c2  0.317500   0.798093  NaN
+  5C    10 SINGLE_c3  0.206250   0.778745  NaN
+  5C    10 SINGLE_c4  0.330417   0.797955  NaN
+  5C    10       AVG  0.347083        NaN  NaN
+  5C    10       ENS  0.318750        NaN  NaN
+  5C    10       CSV  0.534167        NaN   c1
+  5C    10     PRUNE  0.420833        NaN  -c3
+  5C    10    ORACLE  0.534167        NaN  NaN
+  5C    10       MIX  0.530833        NaN  NaN
+  7C     8 SINGLE_c1  0.613333   0.928552  NaN
+  7C     8 SINGLE_c2  0.603750   0.905473  NaN
+  7C     8 SINGLE_c3  0.520417   0.916390  NaN
+  7C     8 SINGLE_c4  0.532917   0.881288  NaN
+  7C     8       AVG  0.567604        NaN  NaN
+  7C     8       ENS  0.592083        NaN  NaN
+  7C     8       CSV  0.613333        NaN   c1
+  7C     8     PRUNE  0.615000        NaN  -c4
+  7C     8    ORACLE  0.613333        NaN  NaN
+  7C     8       MIX  0.631250        NaN  NaN
+  7C     9 SINGLE_c1  0.637083   0.956468  NaN
+  7C     9 SINGLE_c2  0.640417   0.869956  NaN
+  7C     9 SINGLE_c3  0.566667   0.919569  NaN
+  7C     9 SINGLE_c4  0.612917   0.903123  NaN
+  7C     9       AVG  0.614271        NaN  NaN
+  7C     9       ENS  0.647083        NaN  NaN
+  7C     9       CSV  0.637083        NaN   c1
+  7C     9     PRUNE  0.638333        NaN  -c2
+  7C     9    ORACLE  0.640417        NaN  NaN
+  7C     9       MIX  0.643333        NaN  NaN
+  7C    10 SINGLE_c1  0.569583   0.826838  NaN
+  7C    10 SINGLE_c2  0.626250   0.968905  NaN
+  7C    10 SINGLE_c3  0.500833   0.910310  NaN
+  7C    10 SINGLE_c4  0.540417   0.888751  NaN
+  7C    10       AVG  0.559271        NaN  NaN
+  7C    10       ENS  0.605000        NaN  NaN
+  7C    10       CSV  0.626250        NaN   c2
+  7C    10     PRUNE  0.583333        NaN  -c1
+  7C    10    ORACLE  0.626250        NaN  NaN
+  7C    10       MIX  0.615000        NaN  NaN
+
+mean of seeds (%), S0 CNN ERM: 5C 35.8, 7C 50.2
+ task         5C    7C
+arm                  
+SINGLE_c1  45.2  60.7
+SINGLE_c2  27.9  62.3
+SINGLE_c3  21.5  52.9
+SINGLE_c4  33.5  56.2
+AVG        32.0  58.0
+ENS        32.6  61.5
+CSV        37.4  62.6
+PRUNE      32.9  61.2
+ORACLE     45.2  62.7
+MIX        48.6  63.0
